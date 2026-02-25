@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.why {
+  padding: 80px 5%;
+  background: #f3f1ed;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: #2b2b2b;
+}
+
+.title span {
+  color: #b08968;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* FORCE 2ND ROW STRUCTURE */
+.image-card {
+  grid-column: 1 / span 2;
+  height: 280px;
+}
+
+.big {
+  grid-column: 3;
+  height: 280px;
+}
+
+/* TOP CARDS HEIGHT */
+.grid > .card:nth-child(-n+3) {
+  height: 240px;
+}
+
+/* CARD BASE */
+.card {
+  border-radius: 24px;
+  padding: 35px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LIGHT */
+.light {
+  background: #e8e3dc;
+}
+
+/* DARK */
+.dark {
+  background: #5b3f2f;
+  color: white;
+}
+
+/* IMAGE */
+.image-card {
+  padding: 0;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 30px;
+  background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+  color: white;
+}
+
+.bottom-text {
+  position: absolute;
+  bottom: 35px;
+  left: 35px;
+}
